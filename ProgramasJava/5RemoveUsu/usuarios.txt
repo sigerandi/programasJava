@@ -1,0 +1,3 @@
+pedro,pedro@gmail.com
+pepito,pepito@gmail.com
+juan,juan@gmail.com
